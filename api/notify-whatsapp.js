@@ -18,7 +18,7 @@ export default async function handler(req, res) {
   const allowedOrigins = [
     'https://www.taxisprovencaleaix.fr',
     'https://taxisprovencaleaix.fr',
-    'https://provencalcoasttaxi-v2.vercel.app',
+    'https://provencale-vtc-aix.vercel.app',
   ]
   const origin = req.headers.origin || ''
   if (allowedOrigins.includes(origin) || origin.endsWith('.vercel.app')) {

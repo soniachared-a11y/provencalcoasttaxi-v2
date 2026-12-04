@@ -282,7 +282,7 @@ export default function HeroAlt() {
           <img
             ref={imageRef}
             src="/images/passager-happy.jpg"
-            alt="Passagère à l'arrière d'un véhicule Taxis Provençale Aix, installée confortablement"
+            alt="Passagère à l'arrière d'un véhicule Provençale VTC Aix, installée confortablement"
             width={1200}
             height={800}
             style={{

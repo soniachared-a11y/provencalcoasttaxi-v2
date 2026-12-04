@@ -4,20 +4,20 @@
 //
 // Slugs (doivent matcher les routes dans App.jsx, vercel.json, sitemap.xml
 // et scripts/prerender.mjs) :
-//   /taxi-aeroport-marseille-aix-en-provence
-//   /taxi-gare-tgv-aix-en-provence
+//   /vtc-aeroport-marseille-aix-en-provence
+//   /vtc-gare-tgv-aix-en-provence
 //   /vtc-luberon-gordes-cassis
 //   /chauffeur-prive-mariage-aix
 
 export const LONGTAIL = {
-  'taxi-aeroport-marseille-aix-en-provence': {
-    slug: 'taxi-aeroport-marseille-aix-en-provence',
+  'vtc-aeroport-marseille-aix-en-provence': {
+    slug: 'vtc-aeroport-marseille-aix-en-provence',
     // SEO
-    title: 'Taxi aéroport Marseille ↔ Aix-en-Provence | 65 € fixe 24h/24 — Taxis Provençale Aix',
-    description: 'Taxi et VTC Aix-en-Provence → aéroport Marseille-Provence (Marignane) à 65 € fixe, 42 km en 35 min. Suivi de vol, panneau nominatif, disponible 24h/24. Réservez au 06 15 96 32 75.',
+    title: 'VTC aéroport Marseille ↔ Aix-en-Provence | 65 € fixe 24h/24 — Provençale VTC Aix',
+    description: 'VTC Aix-en-Provence → aéroport Marseille-Provence (Marignane) à 65 € fixe, 42 km en 35 min. Suivi de vol, panneau nominatif, disponible 24h/24. Réservez au 06 15 96 32 75.',
     // Hero
     label: 'Transfert aéroport',
-    h1: 'Taxi Aix-en-Provence → aéroport Marseille-Provence',
+    h1: 'VTC Aix-en-Provence → aéroport Marseille-Provence',
     heroBaseline: '65 € fixe, 35 minutes, 42 km. Suivi de vol, panneau nominatif, aucun supplément retard.',
     heroImage: '/images/mercedes-motion.jpeg',
     heroImageAlt: 'Mercedes sur autoroute entre Aix-en-Provence et l\'aéroport Marseille-Provence',
@@ -57,10 +57,10 @@ export const LONGTAIL = {
         ],
       },
       {
-        heading: 'Pourquoi réserver à l\'avance plutôt que prendre un taxi sur place ?',
+        heading: 'Pourquoi réserver à l\'avance plutôt que prendre un VTC sur place ?',
         paragraphs: [
-          'À votre arrivée à Marseille-Provence, la file d\'attente aux taxis dépasse régulièrement 25-30 minutes en pleine saison (juillet-août, Pâques, salons professionnels). Les taxis classiques n\'affichent pas le prix à l\'avance et appliquent un tarif compteur majoré en soirée (+15 %) et le dimanche (+17 %).',
-          'En réservant Taxis Provençale Aix à l\'avance : aucune attente à l\'arrivée, tarif fixe garanti écrit noir sur blanc, véhicule Mercedes récent avec Wi-Fi et chargeurs, chauffeur bilingue français/anglais habitué aux voyageurs d\'affaires et internationaux.',
+          'À votre arrivée à Marseille-Provence, la file d\'attente aux VTC dépasse régulièrement 25-30 minutes en pleine saison (juillet-août, Pâques, salons professionnels). Les VTC classiques n\'affichent pas le prix à l\'avance et appliquent un tarif compteur majoré en soirée (+15 %) et le dimanche (+17 %).',
+          'En réservant Provençale VTC Aix à l\'avance : aucune attente à l\'arrivée, tarif fixe garanti écrit noir sur blanc, véhicule Mercedes récent avec Wi-Fi et chargeurs, chauffeur bilingue français/anglais habitué aux voyageurs d\'affaires et internationaux.',
         ],
       },
     ],
@@ -72,7 +72,7 @@ export const LONGTAIL = {
       },
       {
         q: 'Le tarif de 65 € est-il valable aussi la nuit et le dimanche ?',
-        r: 'Oui, 65 € fixe 7j/7, 24h/24, 365 jours par an, y compris jours fériés. Aucune majoration nocturne, aucune majoration dominicale, contrairement aux taxis classiques avec compteur.',
+        r: 'Oui, 65 € fixe 7j/7, 24h/24, 365 jours par an, y compris jours fériés. Aucune majoration nocturne, aucune majoration dominicale, contrairement aux VTC classiques avec compteur.',
       },
       {
         q: 'Combien de bagages puis-je emporter ?',
@@ -88,23 +88,23 @@ export const LONGTAIL = {
       },
     ],
     // CTA final
-    ctaTitle: 'Réservez votre taxi aéroport à 65 €',
+    ctaTitle: 'Réservez votre VTC aéroport à 65 €',
     ctaDesc: 'Confirmation en 15 minutes, tarif fixe garanti par SMS.',
     // Schema.org Service
-    schemaName: 'Transfert taxi Aix-en-Provence → aéroport Marseille-Provence',
+    schemaName: 'Transfert VTC Aix-en-Provence → aéroport Marseille-Provence',
     schemaPrice: 65,
     schemaDescription: 'Transfert privé Mercedes entre Aix-en-Provence et l\'aéroport Marseille-Provence Marignane. Tarif fixe 65 €, 42 km en 35 minutes, disponible 24h/24 avec suivi de vol en temps réel.',
   },
 
-  'taxi-gare-tgv-aix-en-provence': {
-    slug: 'taxi-gare-tgv-aix-en-provence',
-    title: 'Taxi gare TGV Aix-en-Provence | 25 € fixe 24h/24 — Taxis Provençale Aix',
-    description: 'Taxi et VTC entre Aix-en-Provence centre et la gare TGV d\'Aix à 25 € fixe. 12 km en 15 min. Disponible 24h/24, panneau nominatif à l\'arrivée du train. Réservation au 06 15 96 32 75.',
-    label: 'Taxi gare TGV',
-    h1: 'Taxi gare TGV Aix-en-Provence ↔ centre-ville',
+  'vtc-gare-tgv-aix-en-provence': {
+    slug: 'vtc-gare-tgv-aix-en-provence',
+    title: 'VTC gare TGV Aix-en-Provence | 25 € fixe 24h/24 — Provençale VTC Aix',
+    description: 'VTC entre Aix-en-Provence centre et la gare TGV d\'Aix à 25 € fixe. 12 km en 15 min. Disponible 24h/24, panneau nominatif à l\'arrivée du train. Réservation au 06 15 96 32 75.',
+    label: 'VTC gare TGV',
+    h1: 'VTC gare TGV Aix-en-Provence ↔ centre-ville',
     heroBaseline: '25 € fixe, 15 minutes, 12 km. Panneau nominatif sur quai, disponible pour tous les trains.',
     heroImage: '/images/provence-image.jpg',
-    heroImageAlt: 'Taxi Mercedes à la gare TGV d\'Aix-en-Provence',
+    heroImageAlt: 'VTC Mercedes à la gare TGV d\'Aix-en-Provence',
     priceBox: {
       label: 'Tarif fixe centre-ville ↔ gare TGV',
       price: '25 €',
@@ -116,7 +116,7 @@ export const LONGTAIL = {
       {
         heading: 'Le transfert le plus rapide entre Aix centre et la gare TGV',
         paragraphs: [
-          'La gare Aix-en-Provence TGV est située à 12 km au sud-ouest de la ville, à L\'Arbois, à l\'écart du centre historique. Aucune ligne de métro ne la dessert, le bus n\'y passe que toutes les 30 minutes avec 25 minutes de trajet. Le taxi est de loin la solution la plus rapide et la plus confortable.',
+          'La gare Aix-en-Provence TGV est située à 12 km au sud-ouest de la ville, à L\'Arbois, à l\'écart du centre historique. Aucune ligne de métro ne la dessert, le bus n\'y passe que toutes les 30 minutes avec 25 minutes de trajet. Le VTC est de loin la solution la plus rapide et la plus confortable.',
           'Notre tarif est fixe à 25 € quelle que soit l\'adresse de départ dans Aix centre (Cours Mirabeau, La Rotonde, Vieil Aix, Mazarin, Sextius, Bellevue). Nous ajustons automatiquement l\'heure de prise en charge selon votre heure de train, en tenant compte du trafic et du temps d\'enregistrement.',
           'À l\'arrivée, votre chauffeur vous attend sur le quai de descente avec un panneau à votre nom. Il prend en charge vos bagages jusqu\'au véhicule stationné à 30 mètres. Les trains retardés sont suivis en temps réel via SNCF Connect, aucun supplément n\'est facturé.',
         ],
@@ -144,7 +144,7 @@ export const LONGTAIL = {
     ],
     faqs: [
       {
-        q: 'Le taxi attend-il automatiquement si mon train est en retard ?',
+        q: 'Le VTC attend-il automatiquement si mon train est en retard ?',
         r: 'Oui. Nous suivons votre train en temps réel via SNCF Connect. En cas de retard, votre chauffeur reste sur place sans surcoût. Seuls les trains annulés nécessitent une nouvelle réservation.',
       },
       {
@@ -156,7 +156,7 @@ export const LONGTAIL = {
         r: 'Oui, tarif fixe 35 €, 30 minutes de trajet direct. Très utilisé par les voyageurs Paris → Aix-TGV → avion Marseille. Réservation possible à J-1 minimum.',
       },
       {
-        q: 'Peut-on partager le taxi avec d\'autres voyageurs pour réduire le coût ?',
+        q: 'Peut-on partager le VTC avec d\'autres voyageurs pour réduire le coût ?',
         r: 'Nous pratiquons le tarif véhicule, pas par personne. Donc 25 € que vous soyez 1 ou 3 personnes en Classe E, ou 1 à 7 personnes en Classe V (à 35 €). Plus vous êtes, moins c\'est cher par personne.',
       },
       {
@@ -164,22 +164,22 @@ export const LONGTAIL = {
         r: 'Non, tarif unique 25 € 24h/24, 7j/7. Nous opérons aussi pour les trains de nuit (arrivée 6h30, départ 22h15) sans majoration.',
       },
     ],
-    ctaTitle: 'Réservez votre taxi gare TGV à 25 €',
+    ctaTitle: 'Réservez votre VTC gare TGV à 25 €',
     ctaDesc: 'Réservation en 1 minute, confirmation immédiate par SMS.',
-    schemaName: 'Transfert taxi Aix-en-Provence centre ↔ gare TGV',
+    schemaName: 'Transfert VTC Aix-en-Provence centre ↔ gare TGV',
     schemaPrice: 25,
-    schemaDescription: 'Taxi privé Mercedes entre Aix-en-Provence centre-ville et la gare TGV. Tarif fixe 25 €, 12 km en 15 minutes, panneau nominatif à l\'arrivée.',
+    schemaDescription: 'VTC privé Mercedes entre Aix-en-Provence centre-ville et la gare TGV. Tarif fixe 25 €, 12 km en 15 minutes, panneau nominatif à l\'arrivée.',
   },
 
   'vtc-luberon-gordes-cassis': {
     slug: 'vtc-luberon-gordes-cassis',
-    title: 'VTC Luberon, Gordes, Cassis | Chauffeur privé Provence — Taxis Provençale Aix',
+    title: 'VTC Luberon, Gordes, Cassis | Chauffeur privé Provence — Provençale VTC Aix',
     description: 'VTC privé au départ d\'Aix-en-Provence pour le Luberon (Gordes, Roussillon, Ménerbes), Cassis et les Calanques. Mercedes avec chauffeur bilingue, journée sur mesure dès 450 €.',
     label: 'Tourisme Provence',
     h1: 'VTC Luberon, Gordes, Cassis — chauffeur privé Provence',
     heroBaseline: 'Journée complète Mercedes avec chauffeur bilingue dès 450 €. Itinéraire sur mesure.',
     heroImage: '/images/lavande-soleil.jpg',
-    heroImageAlt: 'Champs de lavande dans le Luberon avec Mercedes de Taxis Provençale Aix',
+    heroImageAlt: 'Champs de lavande dans le Luberon avec Mercedes de Provençale VTC Aix',
     priceBox: {
       label: 'Journée complète 8h',
       price: 'dès 450 €',
@@ -254,7 +254,7 @@ export const LONGTAIL = {
 
   'chauffeur-prive-mariage-aix': {
     slug: 'chauffeur-prive-mariage-aix',
-    title: 'Chauffeur privé mariage Aix-en-Provence | Mercedes cérémonie — Taxis Provençale Aix',
+    title: 'Chauffeur privé mariage Aix-en-Provence | Mercedes cérémonie — Provençale VTC Aix',
     description: 'Chauffeur privé pour mariage à Aix-en-Provence et alentours. Mercedes Classe S avec rubans, navettes invités, transferts aéroport et hôtel. Devis personnalisé, équipes dédiées.',
     label: 'Événements & mariage',
     h1: 'Chauffeur privé mariage à Aix-en-Provence',

@@ -153,8 +153,8 @@ export default function AProposPage() {
     <>
       <SEOHead
         path="/a-propos"
-        title="À propos — Taxis Provençale Aix | Chauffeur privé depuis 10 ans à Aix-en-Provence"
-        description="Découvrez Taxis Provençale Aix : plus de 10 ans d'expérience en transport privé haut de gamme en Provence. Chauffeurs bilingues, flotte Mercedes entretenue quotidiennement, service 24h/24."
+        title="À propos — Provençale VTC Aix | Chauffeur privé depuis 10 ans à Aix-en-Provence"
+        description="Découvrez Provençale VTC Aix : plus de 10 ans d'expérience en transport privé haut de gamme en Provence. Chauffeurs bilingues, flotte Mercedes entretenue quotidiennement, service 24h/24."
       />
       {/* ── HERO ───────────────────────────────────────────── */}
       <section
@@ -348,7 +348,7 @@ export default function AProposPage() {
               }} />
               <img
                 src="/images/flotte-hotel-luxe.jpg"
-                alt="Chauffeur Taxis Provençale Aix"
+                alt="Chauffeur Provençale VTC Aix"
                 width={1200}
                 height={800}
                 loading="lazy"
@@ -727,7 +727,7 @@ export default function AProposPage() {
             fontWeight: 400, color: '#fff',
             margin: '0 0 16px',
           }}>
-            Vivez l'expérience Taxis Provençale Aix
+            Vivez l'expérience Provençale VTC Aix
           </h2>
           <p style={{
             fontFamily: 'Sora', fontSize: 14, color: 'rgba(255,255,255,0.85)',

@@ -26,8 +26,8 @@ const ROUTES = [
   { path: '/a-propos', file: 'a-propos/index.html' },
   { path: '/contact', file: 'contact/index.html' },
   { path: '/mentions-legales', file: 'mentions-legales/index.html' },
-  { path: '/taxi-aeroport-marseille-aix-en-provence', file: 'taxi-aeroport-marseille-aix-en-provence/index.html' },
-  { path: '/taxi-gare-tgv-aix-en-provence', file: 'taxi-gare-tgv-aix-en-provence/index.html' },
+  { path: '/vtc-aeroport-marseille-aix-en-provence', file: 'vtc-aeroport-marseille-aix-en-provence/index.html' },
+  { path: '/vtc-gare-tgv-aix-en-provence', file: 'vtc-gare-tgv-aix-en-provence/index.html' },
   { path: '/vtc-luberon-gordes-cassis', file: 'vtc-luberon-gordes-cassis/index.html' },
   { path: '/chauffeur-prive-mariage-aix', file: 'chauffeur-prive-mariage-aix/index.html' },
 ]

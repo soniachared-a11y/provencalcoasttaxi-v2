@@ -645,7 +645,7 @@ export default function FlottePage() {
     <>
       <SEOHead
         path="/flotte"
-        title="Mercedes avec chauffeur Aix-en-Provence | Classe S, E, V 7 places — Taxis Provençale Aix"
+        title="Mercedes avec chauffeur Aix-en-Provence | Classe S, E, V 7 places — Provençale VTC Aix"
         description="Flotte Mercedes haut de gamme à Aix-en-Provence : Classe E business, Classe S prestige sièges massants, Classe V van 7 places. Wi-Fi, climatisation, cuir. Transfert aéroport Marseille, gare TGV, Luberon. Tarif fixe. ☎ 06 15 96 32 75."
       />
       {/* ── HERO ── */}

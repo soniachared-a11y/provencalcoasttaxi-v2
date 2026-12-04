@@ -50,7 +50,7 @@ export default function LongTailPage({ slug }) {
       { '@type': 'City', name: 'Aix-en-Provence' },
       { '@type': 'AdministrativeArea', name: 'Provence-Alpes-Côte d\'Azur' },
     ],
-    serviceType: 'TaxiService',
+    serviceType: 'ProfessionalService',
     offers: {
       '@type': 'Offer',
       price: data.schemaPrice,
@@ -122,7 +122,7 @@ export default function LongTailPage({ slug }) {
             color: 'var(--lavande)', textDecoration: 'none',
             display: 'inline-block', marginBottom: 18,
           }}>
-            ← Taxis Provençale Aix
+            ← Provençale VTC Aix
           </Link>
           <p style={{
             fontFamily: 'Sora, sans-serif', fontSize: 11, fontWeight: 600,

@@ -1,4 +1,4 @@
-// App.jsx — Taxis Provençale Aix V2
+// App.jsx — Provençale VTC Aix V2
 import { useEffect, lazy, Suspense } from 'react'
 import { Routes, Route, useLocation } from 'react-router-dom'
 import { gsap } from 'gsap'
@@ -43,8 +43,8 @@ function HomePage() {
     <main>
       <SEOHead
         path="/"
-        title="Taxi Aix-en-Provence | VTC & Chauffeur privé 24h/24 — Taxis Provençale Aix"
-        description="Taxi et chauffeur privé VTC à Aix-en-Provence. Mercedes Classe S, E et V. Transfert aéroport Marseille-Provence Marignane, gare TGV Aix, tourisme Luberon, Gordes, Cassis. Tarif fixe garanti, disponible 24h/24 7j/7. ☎ 06 15 96 32 75."
+        title="VTC Aix-en-Provence | Chauffeur privé 24h/24 — Provençale VTC Aix"
+        description="chauffeur privé VTC à Aix-en-Provence. Mercedes Classe S, E et V. Transfert aéroport Marseille-Provence Marignane, gare TGV Aix, tourisme Luberon, Gordes, Cassis. Tarif fixe garanti, disponible 24h/24 7j/7. ☎ 06 15 96 32 75."
       />
       <FlotteVideo />
       <HeroAlt />
@@ -95,8 +95,8 @@ export default function App() {
           <Route path="/contact" element={<ContactPage />} />
           <Route path="/mentions-legales" element={<MentionsLegalesPage />} />
           {/* Pages longue-traîne SEO — un slug dédié par requête business */}
-          <Route path="/taxi-aeroport-marseille-aix-en-provence" element={<LongTailPage slug="taxi-aeroport-marseille-aix-en-provence" />} />
-          <Route path="/taxi-gare-tgv-aix-en-provence" element={<LongTailPage slug="taxi-gare-tgv-aix-en-provence" />} />
+          <Route path="/vtc-aeroport-marseille-aix-en-provence" element={<LongTailPage slug="vtc-aeroport-marseille-aix-en-provence" />} />
+          <Route path="/vtc-gare-tgv-aix-en-provence" element={<LongTailPage slug="vtc-gare-tgv-aix-en-provence" />} />
           <Route path="/vtc-luberon-gordes-cassis" element={<LongTailPage slug="vtc-luberon-gordes-cassis" />} />
           <Route path="/chauffeur-prive-mariage-aix" element={<LongTailPage slug="chauffeur-prive-mariage-aix" />} />
         </Routes>

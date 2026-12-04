@@ -1,10 +1,10 @@
-# Taxis Provençale Aix
+# Provençale VTC Aix
 
-> Service de chauffeur privé VTC et taxi haut de gamme à Aix-en-Provence, spécialisé dans les transferts aéroport Marseille-Provence (Marignane), gare TGV Aix, déplacements affaires et tourisme en Provence. Flotte Mercedes Classe S, E et V. Tarifs fixes garantis, disponible 24h/24 7j/7.
+> Service de chauffeur privé VTC haut de gamme à Aix-en-Provence, spécialisé dans les transferts aéroport Marseille-Provence (Marignane), gare TGV Aix, déplacements affaires et tourisme en Provence. Flotte Mercedes Classe S, E et V. Tarifs fixes garantis, disponible 24h/24 7j/7.
 
 ## Informations essentielles
 
-- **Nom** : Taxis Provençale Aix
+- **Nom** : Provençale VTC Aix
 - **Téléphone** : +33 6 15 96 32 75 (24h/24, 7j/7)
 - **Email** : provencalcoastdriver@gmail.com
 - **Adresse** : 82 avenue Henri Mauriat, 13100 Aix-en-Provence, France
@@ -32,7 +32,7 @@ Tous les véhicules : sièges enfant / rehausseurs disponibles sur demande (grat
 
 ## Questions fréquentes
 
-**Q : Combien coûte un taxi Aix-en-Provence → aéroport Marseille ?**
+**Q : Combien coûte un VTC Aix-en-Provence → aéroport Marseille ?**
 R : 65 € fixe, tout compris. Trajet 35 minutes, 42 km. Suivi de vol, pas de supplément si retard.
 
 **Q : Quel est le numéro à appeler ?**
@@ -67,7 +67,7 @@ R : Oui, 24h/24, 7j/7, 365 jours par an. Tarif nuit (22h-6h) légèrement major�
 
 ## Pages services détaillés
 
-- [Taxi aéroport Marseille ↔ Aix-en-Provence — 65 € fixe](https://www.taxisprovencaleaix.fr/taxi-aeroport-marseille-aix-en-provence)
-- [Taxi gare TGV Aix-en-Provence ↔ centre — 25 € fixe](https://www.taxisprovencaleaix.fr/taxi-gare-tgv-aix-en-provence)
+- [VTC aéroport Marseille ↔ Aix-en-Provence — 65 € fixe](https://www.taxisprovencaleaix.fr/vtc-aeroport-marseille-aix-en-provence)
+- [VTC gare TGV Aix-en-Provence ↔ centre — 25 € fixe](https://www.taxisprovencaleaix.fr/vtc-gare-tgv-aix-en-provence)
 - [VTC Luberon, Gordes, Cassis — journée dès 450 €](https://www.taxisprovencaleaix.fr/vtc-luberon-gordes-cassis)
 - [Chauffeur privé mariage Aix-en-Provence — dès 350 €](https://www.taxisprovencaleaix.fr/chauffeur-prive-mariage-aix)

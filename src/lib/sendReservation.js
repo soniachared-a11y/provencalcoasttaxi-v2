@@ -55,7 +55,7 @@ async function sendToEmail(data) {
     // côté chauffeur, on injecte le branding en tête du message et on tente
     // de pousser un subject dynamique (override si le template a {{subject}}).
     // Volontairement : pas de prix ni de distance (le chauffeur fixe lui-même).
-    const brandLabel = data.marque === 'malacrida' ? 'MALACRIDA TAXI' : 'TAXIS PROVENÇALE AIX'
+    const brandLabel = data.marque === 'malacrida' ? 'MALACRIDA VTC' : 'PROVENÇALE VTC AIX'
     const intentLabel = data.intent === 'devis' ? 'DEMANDE DE DEVIS' : 'DEMANDE DE RÉSERVATION'
     const intentSubject = data.intent === 'devis' ? 'Demande de devis' : 'Demande de réservation'
     const brandHeader = `🏷️ ${brandLabel} — ${intentLabel}`

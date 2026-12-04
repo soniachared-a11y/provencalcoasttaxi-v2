@@ -1,27 +1,27 @@
-// Schema.org JSON-LD — TaxiService + LocalBusiness + FAQPage + Services + Breadcrumbs + HowTo + ItemList
+// Schema.org JSON-LD — ProfessionalService + LocalBusiness + FAQPage + Services + Breadcrumbs + HowTo + ItemList
 import { CONTACT, FAQS, SERVICES, AVIS, FLOTTE } from '../data/content'
 
 const DOMAIN = 'https://www.taxisprovencaleaix.fr'
 
 export function SchemaOrg() {
-  // ── 1. LocalBusiness + TaxiService (core)
+  // ── 1. LocalBusiness + ProfessionalService (core)
   const business = {
     '@context': 'https://schema.org',
-    '@type': ['TaxiService', 'LocalBusiness'],
+    '@type': ['ProfessionalService', 'LocalBusiness'],
     '@id': `${DOMAIN}/#organization`,
-    name: 'Taxis Provençale Aix',
+    name: 'Provençale VTC Aix',
     alternateName: [
-      'Taxi Aix-en-Provence',
+      'VTC Aix-en-Provence',
       'VTC Aix-en-Provence',
       'Chauffeur privé Aix-en-Provence',
-      'Taxi aéroport Marseille',
+      'VTC aéroport Marseille',
       'Navette aéroport Marignane',
-      'Taxi gare TGV Aix',
-      'Taxi Provence',
+      'VTC gare TGV Aix',
       'VTC Provence',
-      'Taxi Luberon',
+      'VTC Provence',
+      'VTC Luberon',
     ],
-    description: 'Service de chauffeur privé VTC et taxi à Aix-en-Provence. Transferts aéroport Marseille-Provence, gare TGV, déplacements affaires et tourisme en Provence. Flotte Mercedes Classe S, E et V. Tarifs fixes garantis, disponible 24h/24 7j/7.',
+    description: 'Service de chauffeur privé VTC à Aix-en-Provence. Transferts aéroport Marseille-Provence, gare TGV, déplacements affaires et tourisme en Provence. Flotte Mercedes Classe S, E et V. Tarifs fixes garantis, disponible 24h/24 7j/7.',
     url: DOMAIN,
     telephone: '+33615963275',
     email: CONTACT.email,
@@ -94,7 +94,7 @@ export function SchemaOrg() {
           actionPlatform: ['http://schema.org/DesktopWebPlatform', 'http://schema.org/MobileWebPlatform'],
         },
         name: 'Réserver un chauffeur privé',
-        description: 'Réservez votre taxi Mercedes à Aix-en-Provence en ligne. Confirmation sous 15 minutes.',
+        description: 'Réservez votre VTC Mercedes à Aix-en-Provence en ligne. Confirmation sous 15 minutes.',
       },
       {
         '@type': 'CommunicateAction',
@@ -111,22 +111,22 @@ export function SchemaOrg() {
     // Keywords pour AI crawlers
     knowsAbout: [
       'transfert aéroport Marseille Provence Marignane',
-      'taxi gare TGV Aix-en-Provence',
+      'VTC gare TGV Aix-en-Provence',
       'navette aéroport Marseille Aix-en-Provence',
       'chauffeur privé Luberon Gordes Roussillon',
       'VTC Aix-en-Provence tarif fixe',
-      'taxi Aix-en-Provence 24h/24',
+      'VTC Aix-en-Provence 24h/24',
       'transport touristique Provence Calanques Cassis',
       'location Mercedes avec chauffeur Provence',
-      'taxi mariage Aix-en-Provence événement',
-      'taxi longue distance Nice Monaco Cannes',
+      'VTC mariage Aix-en-Provence événement',
+      'VTC longue distance Nice Monaco Cannes',
       'transfert hôtel Aix-en-Provence',
-      'taxi Salon-de-Provence Pertuis Manosque',
+      'VTC Salon-de-Provence Pertuis Manosque',
       'navette gare TGV Aix centre-ville',
       'chauffeur privé affaires Aix Marseille',
-      'taxi nuit Aix-en-Provence sans supplément',
+      'VTC nuit Aix-en-Provence sans supplément',
       'VTC premium Mercedes Classe S Provence',
-      'taxi Avignon Aix-en-Provence',
+      'VTC Avignon Aix-en-Provence',
       'transport groupe 7 places Provence',
     ],
   }
@@ -140,7 +140,7 @@ export function SchemaOrg() {
     description: s.desc,
     provider: { '@id': `${DOMAIN}/#organization` },
     areaServed: { '@type': 'AdministrativeArea', name: 'Provence-Alpes-Côte d\'Azur' },
-    serviceType: 'TaxiService',
+    serviceType: 'ProfessionalService',
     ...(s.prix ? { offers: { '@type': 'Offer', price: s.prix.replace(/[^0-9]/g, ''), priceCurrency: 'EUR', description: s.prix } } : {}),
   }))
 
@@ -160,13 +160,13 @@ export function SchemaOrg() {
     })),
   }
 
-  // ── 3bis. HowTo — "Comment réserver un taxi à Aix-en-Provence"
+  // ── 3bis. HowTo — "Comment réserver un VTC à Aix-en-Provence"
   // Ce schema permet aux IA d'extraire les étapes précises et de les citer.
   const howToReserver = {
     '@context': 'https://schema.org',
     '@type': 'HowTo',
     '@id': `${DOMAIN}/#howto-reserver`,
-    name: 'Comment réserver un taxi ou VTC à Aix-en-Provence avec Taxis Provençale Aix',
+    name: 'Comment réserver un VTC à Aix-en-Provence avec Provençale VTC Aix',
     description: 'Réservation simple et rapide en moins de 15 minutes, avec tarif fixe confirmé avant le départ.',
     totalTime: 'PT15M',
     supply: { '@type': 'HowToSupply', name: 'Date, heure, adresse de départ et de destination' },
@@ -211,7 +211,7 @@ export function SchemaOrg() {
     '@context': 'https://schema.org',
     '@type': 'ItemList',
     '@id': `${DOMAIN}/flotte#list`,
-    name: 'Flotte Mercedes — Taxis Provençale Aix',
+    name: 'Flotte Mercedes — Provençale VTC Aix',
     description: 'Flotte premium Mercedes disponible à Aix-en-Provence : Classe E, Classe S, Classe V 7 places.',
     numberOfItems: FLOTTE.length,
     itemListElement: FLOTTE.map((v, i) => ({
@@ -240,8 +240,8 @@ export function SchemaOrg() {
       { '@type': 'ListItem', position: 3, name: 'Flotte', item: `${DOMAIN}/flotte` },
       { '@type': 'ListItem', position: 4, name: 'À propos', item: `${DOMAIN}/a-propos` },
       { '@type': 'ListItem', position: 5, name: 'Contact', item: `${DOMAIN}/contact` },
-      { '@type': 'ListItem', position: 6, name: 'Taxi aéroport Marseille', item: `${DOMAIN}/taxi-aeroport-marseille-aix-en-provence` },
-      { '@type': 'ListItem', position: 7, name: 'Taxi gare TGV', item: `${DOMAIN}/taxi-gare-tgv-aix-en-provence` },
+      { '@type': 'ListItem', position: 6, name: 'VTC aéroport Marseille', item: `${DOMAIN}/vtc-aeroport-marseille-aix-en-provence` },
+      { '@type': 'ListItem', position: 7, name: 'VTC gare TGV', item: `${DOMAIN}/vtc-gare-tgv-aix-en-provence` },
       { '@type': 'ListItem', position: 8, name: 'VTC Luberon Gordes Cassis', item: `${DOMAIN}/vtc-luberon-gordes-cassis` },
       { '@type': 'ListItem', position: 9, name: 'Chauffeur mariage', item: `${DOMAIN}/chauffeur-prive-mariage-aix` },
     ],
@@ -251,9 +251,9 @@ export function SchemaOrg() {
   const webSite = {
     '@context': 'https://schema.org',
     '@type': 'WebSite',
-    name: 'Taxis Provençale Aix',
+    name: 'Provençale VTC Aix',
     url: DOMAIN,
-    description: 'Chauffeur privé et taxi haut de gamme à Aix-en-Provence. Mercedes avec chauffeur, transferts aéroport Marseille, gare TGV. Disponible 24h/24.',
+    description: 'Chauffeur privé et VTC haut de gamme à Aix-en-Provence. Mercedes avec chauffeur, transferts aéroport Marseille, gare TGV. Disponible 24h/24.',
     publisher: { '@id': `${DOMAIN}/#organization` },
   }
 

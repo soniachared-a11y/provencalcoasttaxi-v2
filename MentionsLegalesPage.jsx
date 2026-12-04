@@ -7,7 +7,7 @@ import { useEffect } from 'react'
 
 /* ── Données structurées ── */
 const EDITEUR = {
-  raison: 'Taxis Provençal Aix',
+  raison: 'VTC Provençal Aix',
   dirigeant: 'Yassine Ouerfelli',
   statut: '[À COMPLÉTER : Auto-entrepreneur / SARL / SAS / EI]',
   siret: '[À COMPLÉTER : N° SIRET]',
@@ -68,7 +68,7 @@ const SECTIONS = [
     type: 'text',
     paragraphs: [
       "L'ensemble des éléments constituant le site taxisprovencaleaix.fr — textes, images, logos, graphismes, icônes, vidéos, mise en page — est protégé par les lois en vigueur relatives à la propriété intellectuelle.",
-      "Toute reproduction, représentation, modification ou adaptation de tout ou partie des éléments du site, quel que soit le moyen ou le procédé utilisé, est interdite sans l'autorisation écrite préalable de Taxis Provençal Aix.",
+      "Toute reproduction, représentation, modification ou adaptation de tout ou partie des éléments du site, quel que soit le moyen ou le procédé utilisé, est interdite sans l'autorisation écrite préalable de VTC Provençal Aix.",
       "Toute exploitation non autorisée sera considérée comme constitutive d'une contrefaçon et poursuivie conformément aux articles L.335-2 et suivants du Code de la propriété intellectuelle.",
     ],
   },
@@ -83,7 +83,7 @@ const SECTIONS = [
       },
       {
         titre: 'Données collectées',
-        text: "Dans le cadre de son activité, Taxis Provençal Aix est amenée à collecter les données suivantes : nom, prénom, adresse email, numéro de téléphone, adresse de prise en charge et de destination, ainsi que toute information nécessaire à la réalisation d'une prestation de transport.",
+        text: "Dans le cadre de son activité, VTC Provençal Aix est amenée à collecter les données suivantes : nom, prénom, adresse email, numéro de téléphone, adresse de prise en charge et de destination, ainsi que toute information nécessaire à la réalisation d'une prestation de transport.",
       },
       {
         titre: 'Finalités du traitement',
@@ -131,7 +131,7 @@ const SECTIONS = [
     titre: 'Limitation de responsabilité',
     type: 'text',
     paragraphs: [
-      "Les informations diffusées sur le site taxisprovencaleaix.fr sont fournies à titre indicatif et ne sauraient engager la responsabilité de l'éditeur. Malgré les efforts pour maintenir les informations à jour, Taxis Provençal Aix ne peut garantir leur exactitude ou leur complétude.",
+      "Les informations diffusées sur le site taxisprovencaleaix.fr sont fournies à titre indicatif et ne sauraient engager la responsabilité de l'éditeur. Malgré les efforts pour maintenir les informations à jour, VTC Provençal Aix ne peut garantir leur exactitude ou leur complétude.",
       "L'éditeur ne saurait être tenu responsable des dommages directs ou indirects résultant de l'accès ou de l'utilisation du site, y compris l'inaccessibilité, les pertes de données ou les dommages pouvant affecter votre équipement informatique.",
     ],
   },
@@ -140,7 +140,7 @@ const SECTIONS = [
     titre: 'Liens hypertextes',
     type: 'text',
     paragraphs: [
-      "Le site peut contenir des liens vers d'autres sites internet. Taxis Provençal Aix n'exerce aucun contrôle sur le contenu de ces sites tiers et décline toute responsabilité quant à leur contenu ou aux dommages pouvant résulter de leur utilisation.",
+      "Le site peut contenir des liens vers d'autres sites internet. VTC Provençal Aix n'exerce aucun contrôle sur le contenu de ces sites tiers et décline toute responsabilité quant à leur contenu ou aux dommages pouvant résulter de leur utilisation.",
     ],
   },
   {

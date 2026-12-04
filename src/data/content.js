@@ -1,4 +1,4 @@
-// ── Données statiques — Taxis Provençale Aix
+// ── Données statiques — Provençale VTC Aix
 // Source unique de vérité. Ne jamais hardcoder dans les composants.
 
 export const CONTACT = {
@@ -142,7 +142,7 @@ export const AVIS = [
     nom: 'Sophie L.',
     ville: 'Aix-en-Provence',
     note: 5,
-    texte: 'Service impeccable pour mon transfert vers l\'aéroport de Marseille. Chauffeur ponctuel à 5h du matin, véhicule immaculé, suivi de vol activé. Aucune surprise sur le tarif. Je recommande vivement Taxis Provençale Aix pour tout déplacement en Provence.',
+    texte: 'Service impeccable pour mon transfert vers l\'aéroport de Marseille. Chauffeur ponctuel à 5h du matin, véhicule immaculé, suivi de vol activé. Aucune surprise sur le tarif. Je recommande vivement Provençale VTC Aix pour tout déplacement en Provence.',
   },
   {
     nom: 'Marc D.',
@@ -182,15 +182,15 @@ export const ATOUTS = [
 // ChatGPT, Perplexity, Claude, Gemini extraient les premières phrases comme réponses).
 export const FAQS = [
   {
-    q: 'Combien coûte un taxi entre Aix-en-Provence et l\'aéroport Marseille-Provence ?',
+    q: 'Combien coûte un VTC entre Aix-en-Provence et l\'aéroport Marseille-Provence ?',
     r: 'Le tarif est de 65 € fixe, tout compris, pour le trajet Aix-en-Provence → aéroport Marseille-Provence (Marignane). Distance 42 km, durée 35 minutes. Aucun supplément bagages, péages inclus, tarif identique jour et nuit. Pour un aller-retour, comptez 130 € avec attente gratuite à l\'aéroport.',
   },
   {
-    q: 'Combien coûte un taxi Aix-en-Provence → gare TGV d\'Aix ?',
+    q: 'Combien coûte un VTC Aix-en-Provence → gare TGV d\'Aix ?',
     r: 'Tarif fixe de 25 €, trajet de 12 km en 15 minutes depuis le centre-ville d\'Aix-en-Provence. Disponible 24h/24, même pour les trains de nuit. Panneau nominatif sur quai pour les arrivées.',
   },
   {
-    q: 'Quel est le numéro pour réserver un taxi à Aix-en-Provence ?',
+    q: 'Quel est le numéro pour réserver un VTC à Aix-en-Provence ?',
     r: 'Appelez le +33 6 15 96 32 75 (disponible 24h/24, 7j/7, 365 jours par an). Vous pouvez aussi réserver en ligne sur taxisprovencaleaix.fr/contact, confirmation sous 15 minutes.',
   },
   {
@@ -198,7 +198,7 @@ export const FAQS = [
     r: 'Oui, sièges bébé (0-18 mois), sièges enfant (9 mois-4 ans) et rehausseurs (4-10 ans) disponibles gratuitement sur simple demande à la réservation. Homologués ISOFIX, installés par le chauffeur avant la prise en charge.',
   },
   {
-    q: 'Comment réserver un taxi Taxis Provençale Aix ?',
+    q: 'Comment réserver Provençale VTC Aix ?',
     r: 'Trois options : (1) appel direct au 06 15 96 32 75, (2) formulaire en ligne sur taxisprovencaleaix.fr/contact, (3) email à provencalcoastdriver@gmail.com. Confirmation immédiate avec détail du trajet, véhicule attribué et tarif fixe. Modification ou annulation gratuite jusqu\'à 24 h avant le départ.',
   },
   {
@@ -261,7 +261,7 @@ export const IMAGES = {
 // ── À PROPOS (section dédiée)
 export const ABOUT = {
   paragraphs: [
-    'Taxis Provençale Aix est né d\'une conviction simple : le transport privé en Provence mérite le même niveau d\'exigence que l\'hôtellerie de luxe. Depuis plus de 10 ans, nous accompagnons particuliers et professionnels dans tous leurs déplacements, de l\'aéroport de Marseille aux villages perchés du Luberon.',
+    'Provençale VTC Aix est né d\'une conviction simple : le transport privé en Provence mérite le même niveau d\'exigence que l\'hôtellerie de luxe. Depuis plus de 10 ans, nous accompagnons particuliers et professionnels dans tous leurs déplacements, de l\'aéroport de Marseille aux villages perchés du Luberon.',
     'Notre flotte exclusivement composée de Mercedes récentes — Classe E, Classe S et Classe V — est entretenue quotidiennement. Cuir intégral, climatisation bi-zone, vitres surteintées, Wi-Fi et chargeurs USB : chaque détail est pensé pour votre confort.',
     'Nos chauffeurs expérimentés sont des spécialistes du transport sur mesure. Bilingues français-anglais, formés à l\'accueil VIP, ils connaissent chaque route, chaque raccourci et chaque adresse secrète de Provence. Un service de conciergerie est inclus : recommandations de restaurants, réservations d\'hôtels, itinéraires personnalisés.',
   ],

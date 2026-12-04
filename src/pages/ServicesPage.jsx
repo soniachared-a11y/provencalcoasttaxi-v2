@@ -23,7 +23,7 @@ const ICON_MAP = {
 const SERVICE_IMAGES = [
   '/images/flotte-intercontinental.jpeg',
   '/images/classe-s-interieur.jpg',
-  '/images/Chauffeur-mariage-taxi-a-auxerre.webp',
+  '/images/Chauffeur-mariage-vtc-a-auxerre.webp',
   '/images/van-provence.jpg',
   '/images/lavande-soleil.jpg',
 ]
@@ -395,8 +395,8 @@ export default function ServicesPage() {
     <main ref={pageRef} style={{ background: '#0D1117', minHeight: '100vh', paddingTop: 72 }}>
       <SEOHead
         path="/services"
-        title="Transfert aéroport Marseille, taxi gare TGV Aix, VTC Provence — Taxis Provençale Aix"
-        description="Transfert aéroport Marseille-Provence Marignane, navette gare TGV Aix, taxi Luberon Gordes, déplacements affaires, mariage et événements, longue distance Nice Monaco Cannes. Mercedes avec chauffeur, tarif fixe. ☎ 06 15 96 32 75."
+        title="Transfert aéroport Marseille, VTC gare TGV Aix, VTC Provence — Provençale VTC Aix"
+        description="Transfert aéroport Marseille-Provence Marignane, navette gare TGV Aix, VTC Luberon Gordes, déplacements affaires, mariage et événements, longue distance Nice Monaco Cannes. Mercedes avec chauffeur, tarif fixe. ☎ 06 15 96 32 75."
       />
 
       {/* Hero */}

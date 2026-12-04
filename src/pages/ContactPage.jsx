@@ -222,8 +222,8 @@ export default function ContactPage() {
     <>
       <SEOHead
         path="/contact"
-        title="Réserver taxi Aix-en-Provence | Devis gratuit & tarif fixe — Taxis Provençale Aix"
-        description="Réservez votre taxi ou VTC à Aix-en-Provence en ligne. Confirmation en 15 min, tarif fixe garanti, annulation gratuite 24h. Transferts aéroport Marseille Marignane, gare TGV, Luberon, événements. ☎ 06 15 96 32 75 — disponible 24h/24."
+        title="Réserver un VTC Aix-en-Provence | Devis gratuit & tarif fixe — Provençale VTC Aix"
+        description="Réservez votre VTC à Aix-en-Provence en ligne. Confirmation en 15 min, tarif fixe garanti, annulation gratuite 24h. Transferts aéroport Marseille Marignane, gare TGV, Luberon, événements. ☎ 06 15 96 32 75 — disponible 24h/24."
       />
       {/* HERO + FORM */}
       <section ref={heroRef} className="page-hero" style={{
@@ -847,7 +847,7 @@ export default function ContactPage() {
 
               <div style={{ overflow: 'hidden', position: 'relative' }}>
                 <iframe
-                  title="Localisation Taxis Provençale Aix"
+                  title="Localisation Provençale VTC Aix"
                   src="https://maps.google.com/maps?q=82+avenue+Henri+Mauriat+13100+Aix-en-Provence+France&output=embed&z=15"
                   width="100%" height="380"
                   style={{ display: 'block', border: 'none', filter: 'saturate(0.88) contrast(1.03)' }}
@@ -873,7 +873,7 @@ export default function ContactPage() {
                   </div>
                   <div style={{ flex: 1, minWidth: 0 }}>
                     <div style={{ fontFamily: 'Sora', fontSize: 9, fontWeight: 700, textTransform: 'uppercase', letterSpacing: '0.18em', color: 'var(--olive)', marginBottom: 4 }}>
-                      Taxis Provençale Aix
+                      Provençale VTC Aix
                     </div>
                     <div style={{ fontFamily: 'Sora', fontSize: 12, color: 'var(--texte)', lineHeight: 1.5 }}>
                       {CONTACT.adresse}
